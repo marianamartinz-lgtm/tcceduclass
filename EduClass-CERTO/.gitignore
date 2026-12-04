@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+.pub/
+build/
+android/.gradle/
+android/app/google-services.json
+.env
+*.db
+*.sqlite

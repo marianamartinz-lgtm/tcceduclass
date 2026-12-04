@@ -1,0 +1,10 @@
+MTCC — EduClass
+
+Alterações desta entrega:
+- Adicionadas as áreas Alunos, Chamada, Avaliações e notas e Relatórios ao painel lateral do professor.
+- Alunos: cadastro/edição/inativação, importação por texto/CSV colado e exportação CSV copiável com escola, turma, disciplina e horário.
+- Chamada: presença, falta e falta justificada, com salvamento no banco e histórico por turma.
+- Avaliações: cadastro com data, tipo, descrição, critérios e valor; criação de evento no calendário; lançamento de notas por aluno.
+- Relatórios: consulta ao banco para médias, quantidade de notas e frequência individual.
+
+Importante: este ambiente não tem Flutter/Dart instalado, então não foi possível executar flutter analyze nem compilar o APK aqui. Abra a pasta no seu computador e execute: flutter pub get; flutter analyze; flutter run. Teste também os fluxos com dados de exemplo antes de usar em produção.
